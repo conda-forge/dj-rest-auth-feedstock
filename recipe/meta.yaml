@@ -1,5 +1,5 @@
 {% set name = "dj-rest-auth" %}
-{% set version = "7.2.0" %}
+{% set version = "7.3.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: f77af37da5cf6ee28f03f283a378a2f5761860e72d1d6f2fa3d50e6286000482
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 89ee774f3664f28c3c714ac4c28e338595e840eaad34e4a8f42c3860cefb0b48
 
 build:
   number: 0
